@@ -15,4 +15,4 @@ artifacts/*
 *.duckdb
 *.duckdb.wal
 
-.SPEC.md
+/SPEC.md
