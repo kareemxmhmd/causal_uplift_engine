@@ -1,4 +1,0 @@
-data:
-  url: 
-  raw_csv_path: "data/hillstrom.csv"
-  duckdb_path: "data/uplift.duckdb"
